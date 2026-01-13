@@ -1,0 +1,10 @@
+Control FLow:
+if, else if, else, switch-case, early return pattern
+
+
+⚠️Confusion:
+Fallthrough in switch-case
+
+🖋️ Practice:
+Student grade categorizer
+Rock-papper-scissor logic

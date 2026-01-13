@@ -1,0 +1,17 @@
+Opreators:
+
+Aritmetic, comparison, logical, assignment, unary, ternary
+
+typeof, instanceof
+
+⚠️Confusion:
+
+!!value of truthiness
+
+pre/post increment
+
+🖋️ Practice:
+
+logic condition quizess
+
+scoring logic with ternary

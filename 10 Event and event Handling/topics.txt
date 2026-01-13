@@ -1,0 +1,6 @@
+Event and Event Handling:
+Event binding:addEventListner,removeEventListner
+common Event: Click,input,change,submit,mouseover,keyup
+Event object: target,type,preventDeffault
+Event Bubbling and capturing
+Event delegation

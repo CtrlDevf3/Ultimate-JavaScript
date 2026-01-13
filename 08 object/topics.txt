@@ -1,0 +1,13 @@
+Objects:
+key-value structure
+Dots vs bracket notation
+Nesting and deep access
+Objects destructuring
+looping: forin , Object.keys , Object.entries
+Copying Object: spread ,Object.assign,deep clone
+optional chaining ,computed properties.
+
+
+Practics:
+student manager app
+address book with optional charging

@@ -1,0 +1,105 @@
+Beginner (15 Questions) – Focus: Standard & Arrow Functions + if else
+
+checkEvenOdd(num) → Prints if number is even or odd using if-else.
+
+getGreeting(name) → Returns "Good Morning" or "Good Evening" based on time.
+
+isAdult(age) → Returns true if age >= 18 else false.
+
+getGrade(score) → Returns "A", "B", "C" based on score.
+
+checkLogin(username, password) → Simple if-else validation.
+
+formatName(first, last) → Returns "First Last" (Standard function).
+
+arrowAdd = (a,b)=>a+b → Simple arrow function for addition.
+
+arrowCompare = (a,b)=> a>b ? a : b → Returns greater value.
+
+checkDiscount(price) → If price > 1000, apply 10% discount.
+
+getLanguageMessage(lang) → Returns "Hello" in different languages.
+
+getDayMessage(day) → Returns weekday or weekend message.
+
+checkNumberSign(num) → "Positive", "Negative", "Zero".
+
+printTable(num) → Prints multiplication table using loop
+
+getBMI(weight, height) → Returns health category (Underweight, Fit, etc.).
+
+isLeapYear(year) → Checks leap year using if-else.
+
+🟡 Intermediate (20 Questions) – Focus: Array Methods, Closures, IIFE, Logic
+
+sumArray(arr) → Returns sum using reduce().
+
+filterAdults(users) → Filters users age ≥ 18.
+
+getEmails(users) → Returns array of all emails using map().
+
+getActiveUsers(users) → Filters isActive: true users.
+
+findProduct(products, id) → Finds product using find().
+
+sortByPrice(products) → Sort ascending using sort().
+
+removeDuplicates(arr) → Removes duplicates using Set.
+
+countWords(str) → Returns word count.
+
+Closure: makeCounter() → Returns a function that increments count each time.
+
+Closure: createBankAccount(balance) → Returns deposit & withdraw functions.
+
+IIFE: Write an IIFE that logs "App started" automatically.
+
+calculateAverageRating(ratings) → Average rating from array.
+
+generateSlug(title) → Converts title to slug "Hello World" → "hello-world".
+
+validateEmail(email) → Simple regex check.
+
+getFullName(user) → Object destructuring inside function.
+
+getWeatherMessage(temp) → "Cold", "Warm", "Hot".
+
+Arrow function: square = n => n*n.
+
+Arrow + Filter: getEven = arr => arr.filter(n => n%2===0).
+
+IIFE with parameter: (function(name){ console.log("Welcome "+name); })("Ali");
+
+toggleOnlineStatus(user) → Toggles isOnline boolean.
+
+🔴 Advanced / Real-World (15 Questions) – Focus: Async, Closures, IIFE, Logic & APIs
+
+Closure: createTodoApp() → Returns methods: addTodo, listTodos, removeTodo.
+
+IIFE: Auto run a setup that logs "App Initialized" once.
+
+debounce(fn, delay) → Delays function execution (search input).
+
+throttle(fn, limit) → Limits frequent function calls (scroll events).
+
+Async Function: fetchUsers() → Fetch users from API.
+
+memoize(fn) → Caches results (optimization).
+
+getWeather(city) → Simulate API using setTimeout.
+
+saveToLocalStorage(key, value) and getFromLocalStorage(key) → Manage data.
+
+Arrow + Closure: createTimer = () => { let sec=0; return ()=>++sec }.
+
+IIFE + Closure: Timer that starts counting immediately.
+
+retryFetch(url, retries) → Retry network call.
+
+generateOTP() → Returns random 6-digit number.
+
+formValidator(formData) → Checks empty fields & returns error messages.
+
+toggleTheme() → Toggles dark/light mode.
+
+autoSave(data) → Logs “Auto-saved” every 5 seconds (use setInterval).

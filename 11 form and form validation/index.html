@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Form</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            font-family: Arial, sans-serif;
+        }
+
+        form {
+            background: #fff;
+            padding: 25px;
+            width: 320px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            outline: none;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+        }
+
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        input[type="submit"] {
+            background: #667eea;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background: #5a67d8;
+        }
+
+        input[type="submit"]:active {
+            transform: scale(0.98);
+        }
+        #hid{
+            display: none;
+            color: red;
+            margin-bottom: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <form>
+         <!-- required minlength="3" maxlength="10"   inline validation -->
+        <!-- pattern="[a-z]{3,8}"  pattern validation  -->
+         <input pattern="[a-z]{3,8}"  id="nam" type="text" placeholder="Name">
+        <div id="hid">
+            <small>Error in email</small>
+        </div>
+        <input id="email" type="email" placeholder="Email">
+        <div id="hid">
+            <small>Error in passowrd</small>
+        </div>
+        <input id="password" type="password" placeholder="Password">
+
+        <select>
+            <option value="">Select Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="others">Others</option>
+        </select>
+
+        <textarea placeholder="Tell us about you"></textarea>
+         
+        <input id="submit" type="submit" value="Submit">
+    </form>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

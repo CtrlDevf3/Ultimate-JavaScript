@@ -1,0 +1,7 @@
+DOM:
+DOM tree structure:node,element,text,comment
+Slecting element:getElementById,getElementByClassName,queryslectors,queryslectorAll
+Text/Content access:innertext,textcontent,innerhtml
+Attribute manipulation:getAttribute,setAttribute,removeAttribute
+Dynamic DOM manipulation:createElement,appendChild,removeChild,prepend
+style update via.style and classlist(add,remove,toogle)

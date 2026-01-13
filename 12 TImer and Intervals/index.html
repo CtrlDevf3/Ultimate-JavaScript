@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Download UI</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background:
+                radial-gradient(circle at top, #1a2a6c, #0f2027 70%);
+            overflow: hidden;
+        }
+
+        /* ===== FLOATING LIGHTS ===== */
+        body::before,
+        body::after {
+            content: "";
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: rgba(0, 255, 255, 0.15);
+            filter: blur(120px);
+            animation: float 10s infinite alternate;
+        }
+
+        body::after {
+            background: rgba(255, 0, 150, 0.18);
+            animation-delay: -5s;
+        }
+
+        @keyframes float {
+            from {
+                transform: translate(-50px, -50px);
+            }
+
+            to {
+                transform: translate(50px, 50px);
+            }
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            position: relative;
+            width: 380px;
+            padding: 35px 30px;
+            border-radius: 22px;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow:
+                0 25px 60px rgba(0, 0, 0, 0.6),
+                inset 0 0 25px rgba(255, 255, 255, 0.1);
+            color: #fff;
+            text-align: center;
+            z-index: 1;
+        }
+
+        /* ===== TITLE ===== */
+        .card h2 {
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+        }
+
+        .sub {
+            font-size: 14px;
+            opacity: .8;
+            margin-bottom: 25px;
+        }
+
+        /* ===== PROGRESS WRAP ===== */
+        .progress-wrap {
+            width: 100%;
+            height: 18px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50px;
+            overflow: hidden;
+            box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.6);
+        }
+
+        /* ===== PROGRESS BAR ===== */
+        .progress {
+            height: 100%;
+            width: 0%;
+            border-radius: 50px;
+            background:
+                linear-gradient(120deg,
+                    #00f5ff,
+                    #00ff85,
+                    #00f5ff);
+            background-size: 300% 100%;
+            animation:
+                download 7s cubic-bezier(.65, 0, .35, 1) infinite,
+                glow 2s linear infinite;
+            box-shadow:
+                0 0 15px rgba(0, 255, 200, 0.9),
+                0 0 30px rgba(0, 255, 200, 0.6);
+        }
+
+        /* ===== STATUS ===== */
+        .status {
+            margin-top: 18px;
+            font-size: 15px;
+            letter-spacing: 2px;
+            animation: blink 1.4s infinite alternate;
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes download {
+            0% {
+                width: 0%;
+            }
+
+            100% {
+                width: 100%;
+            }
+        }
+
+        @keyframes glow {
+            from {
+                background-position: 0% 50%;
+            }
+
+            to {
+                background-position: 300% 50%;
+            }
+        }
+
+        @keyframes blink {
+            from {
+                opacity: .6;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h2>DOWNLOADING</h2>
+        <div class="sub">Preparing your files</div>
+
+        <div class="progress-wrap">
+            <div class="progress"></div>
+        </div>
+
+        <div class="status">PLEASE WAIT…</div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 9;
+            box-sizing: border-box;
+        }
+        body {
+            background: #000;
+            color: Red;
+            justify-items: center;
+        }
+        button {
+            padding: 10px 20px;
+            border-radius: 10px;
+            background-color: aqua;
+            font-weight: 500;
+        }
+        button:hover {
+            cursor: pointer;
+            background-color: rgb(24, 189, 189);
+        }
+    </style>
+</head>
+<body>
+    <div class="counter">
+        <h1></h1>
+        <button>Stop</button>
+        <h2 id="dots">Hackers<span></span></h2>
+    </div>
+    <script>
+        let h1 = document.querySelector('h1');
+        let button = document.querySelector('button');
+        let dots = document.querySelector('span');
+        let timer = 0;
+        let dot = ''
+        let stop = setInterval(() => {
+            h1.textContent = timer++;
+            dot += '.';
+            dots.innerText=dot;
+        }, 1000);
+        button.addEventListener('click', function () {
+            clearInterval(stop) 
+        })
+    </script>
+</body>
+</html> -->

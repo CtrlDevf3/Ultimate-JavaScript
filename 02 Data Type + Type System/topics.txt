@@ -1,0 +1,50 @@
+Primitive data types:
+
+string
+
+number
+
+boolean
+
+null
+
+undefined
+
+symbol
+
+bigint
+
+Reference types:
+
+Arrays
+
+Objects
+
+Functions
+
+Dynamic typing
+
+⚠️ Common Confusion:
+typeof quirks (e.g., typeof null === 'object')
+
+Type coercion (== vs. ===)
+
+Truthy vs. Falsy values
+
+🖋️ Practice:
+Predict the result of:
+
+true + false
+
+null + 1
+
+5 + '5'
+
+!!undefined
+
+🎯 Usage:
+API Validation
+
+Form Handling
+
+State Checks
